@@ -1,0 +1,3 @@
+#!/bin/sh
+# Maven Wrapper script - simplified version
+# For full version, use: mvn wrapper:wrapper

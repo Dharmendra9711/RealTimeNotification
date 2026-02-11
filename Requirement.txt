@@ -1,0 +1,26 @@
+Summary
+The purpose of this Proof of Concept (PoC) is to demonstrate a scalable,
+ real-time notification broadcast service using a Spring Framework 4 WebSocket backend 
+ and a lightweight React frontend. The PoC explicitly validates that notifications
+  can be reliably delivered to all connected users across multiple backend instances.
+
+This PoC will implement a broadcast notification service where:
+
+Multiple users can connect via WebSockets
+
+Notifications triggered by any user or system event are delivered to all
+ connected users, regardless of which backend instance they are connected to
+
+The backend can be horizontally scaled using Docker
+
+
+Spring Framework 4 application
+
+
+WebSocket
+
+Horizontal scaling via multiple backend instances
+
+Shared infrastructure to coordinate message delivery across instances
+
+REST endpoint for health checks and triggering notifications
